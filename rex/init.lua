@@ -27,4 +27,4 @@ end
 
 rex.bind("ctrl+a>[BracketLeft]", "pane.copy_mode.enter")
 
-rex.bind("ctrl+l", "com.superlogical.terminal.clear")
+rex.bind("ctrl+l", "pane.send_key", { key = "ctrl+l" })
