@@ -40,7 +40,8 @@ fi
 export PATH=${ASDF_DATA_DIR:-$HOME/.asdf}/shims:/opt/homebrew/opt/libpq/bin:~/.mix/escripts:$HOME/.local/bin:$GOPATH/bin:$HOME/.dotnet/tools:$HOME/.elan/bin:$PATH
 
 _clear_screen_keep_scrollback() {
-  repeat $LINES print
+  local n=$(( LINES - 2 )) # 2-line starship prompt
+  (( n > 0 )) && print -rn -- "${(pl:$n::\n:)}" >$TTY
   zle clear-screen
 }
 zle -N _clear_screen_keep_scrollback
