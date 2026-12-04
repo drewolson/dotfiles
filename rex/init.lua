@@ -7,6 +7,11 @@ rex.bind("ctrl+a>j", "pane.focus", { direction = "down" })
 rex.bind("ctrl+a>k", "pane.focus", { direction = "up" })
 rex.bind("ctrl+a>l", "pane.focus", { direction = "right" })
 
+rex.bind("ctrl+a>ctrl+h", "pane.focus", { direction = "left" })
+rex.bind("ctrl+a>ctrl+j", "pane.focus", { direction = "down" })
+rex.bind("ctrl+a>ctrl+k", "pane.focus", { direction = "up" })
+rex.bind("ctrl+a>ctrl+l", "pane.focus", { direction = "right" })
+
 rex.bind("ctrl+a>shift+,", "pane.resize", { amount = 10, direction = "left" })
 rex.bind("ctrl+a>shift+.", "pane.resize", { amount = 10, direction = "right" })
 rex.bind("ctrl+a>-", "pane.resize", { amount = 10, direction = "down" })
