@@ -37,7 +37,7 @@ if [ -d /opt/homebrew/opt/llvm@12 ]; then
   export PATH=/opt/homebrew/opt/llvm@12/bin:$PATH
 fi
 
-export PATH=${ASDF_DATA_DIR:-$HOME/.asdf}/shims:/opt/homebrew/opt/libpq/bin:~/.mix/escripts:$HOME/.local/bin:$GOPATH/bin:$HOME/.dotnet/tools:$HOME/.elan/bin:$PATH
+export PATH=${ASDF_DATA_DIR:-$HOME/.asdf}/shims:/opt/homebrew/opt/libpq/bin:~/.mix/escripts:$HOME/.local/bin:$GOPATH/bin:$HOME/.dotnet/tools:$HOME/.elan/bin:$HOME/.omlx/bin:$PATH
 
 _clear_screen_keep_scrollback() {
   local n=$(( LINES - 2 )) # 2-line starship prompt
